@@ -11,7 +11,16 @@ body {
     padding: 1rem;
 }
 
-
-.lampOff{
-    src: "./img/white_lamp.png";
+button{
+    border-radius: 20%;
+    padding: 2rem;
+    border-color: chocolate;
+}
+.on{
+    background-color: green;
+    color: chocolate;
+}
+.off{
+    background-color: red;
+    color: black;
 }
