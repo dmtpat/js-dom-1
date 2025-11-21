@@ -10,3 +10,8 @@ body {
     font-family: sans-serif;
     padding: 1rem;
 }
+
+
+.lampOff{
+    src: "./img/white_lamp.png";
+}
